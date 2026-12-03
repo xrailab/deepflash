@@ -1,0 +1,200 @@
+[
+  {
+    "path": "assets/cover_4.png",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/cover_4.png",
+    "sha256": "ff685840dca1a4ded53c9db39673bbc8703a1900067c83a1eeef6961cffaade1",
+    "bytes": 5112314
+  },
+  {
+    "path": "assets/NN_new_2.png",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/NN_new_2.png",
+    "sha256": "565ca43a45acdec7c4e250823c37ee5d45fbd78cce05d9b80a5d086b2d58b6c2",
+    "bytes": 5347088
+  },
+  {
+    "path": "assets/flash_no_flash.mp4",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/flash_no_flash.mp4",
+    "sha256": "3a10d75556ff3c3e793c937ae5fd38af4fe3533c19ba09e81776ae5c9d15e443",
+    "bytes": 58853417
+  },
+  {
+    "path": "assets/input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/input.jpg",
+    "sha256": "8eef315b812a85c2eb4b68050785c496eaf4289e2fcd072105793fbc1717d478",
+    "bytes": 146360
+  },
+  {
+    "path": "assets/prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/prediction.jpg",
+    "sha256": "a19ad24ccf7205d97ace839d1aa60d1a8114c16f0f7793e5d032fb6268fbff0f",
+    "bytes": 162746
+  },
+  {
+    "path": "assets/test_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/test_input.jpg",
+    "sha256": "94bf2875086e99d49e9dd49356701ad7ebb82893bd1b9a7d4b772895fe793e5f",
+    "bytes": 176012
+  },
+  {
+    "path": "assets/test_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/test_prediction.jpg",
+    "sha256": "7fb8bb594cbea9de5dfe2d2e3264e8f613faf4151ba851c5692efb3216ee4436",
+    "bytes": 191526
+  },
+  {
+    "path": "assets/val_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/val_prediction.jpg",
+    "sha256": "8789fd2ee91792f3583f938145a01f163e440ddbe181911bf27e69fe416282c5",
+    "bytes": 171851
+  },
+  {
+    "path": "assets/val_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/val_input.jpg",
+    "sha256": "ef4cc67c01dc1eb7a60bb8e0fefb397c43cec23e4927951993c0ae07ba7fc23d",
+    "bytes": 162390
+  },
+  {
+    "path": "assets/img/monica_orig.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/monica_orig.jpg",
+    "sha256": "df97d90b4b2a02f2de5dee0f134020097fcf3a8f7d0d59af86115a6804978626",
+    "bytes": 1566161
+  },
+  {
+    "path": "assets/img/monica_res.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/monica_res.jpg",
+    "sha256": "6a8bd6779598d0383974ebd8348a0c1cf5e0671746334112811813f86fa1be4c",
+    "bytes": 886065
+  },
+  {
+    "path": "assets/img/flash.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/flash.jpg",
+    "sha256": "1c34667fe57af84d12ce7d8e45d2cab4513e8a6b449e63147bfe40e84daae55e",
+    "bytes": 232298
+  },
+  {
+    "path": "assets/img/prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/prediction.jpg",
+    "sha256": "0324e0568389e57b13f7db8b9448e7263485afd4d1d2898ffbe29110f0b027c0",
+    "bytes": 229266
+  },
+  {
+    "path": "assets/img/2_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/2_input.jpg",
+    "sha256": "4097d0b306ed22b09071feceed36621b82e6c36c6cff130b0c48d4fe5b36236d",
+    "bytes": 178226
+  },
+  {
+    "path": "assets/img/2_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/2_prediction.jpg",
+    "sha256": "85bf261fd8743b06d3618fc2fb5a2f5a484fad0e0238108f438273100863f80a",
+    "bytes": 198954
+  },
+  {
+    "path": "assets/img/11_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/11_input.jpg",
+    "sha256": "0e7765fc44f36370f7825f94a84e5b66672d96602088cd59ff5a6840f6d2c0df",
+    "bytes": 159182
+  },
+  {
+    "path": "assets/img/11_prediction_eye.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/11_prediction_eye.jpg",
+    "sha256": "ce8429b8bc850457693d0f773249203fbce8e6c585a658405c8f2cbc9da41d49",
+    "bytes": 213263
+  },
+  {
+    "path": "assets/img/8_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/8_input.jpg",
+    "sha256": "9ff68f3b4292f0b6a6769c41557765208de465a8dc28e6fbbccd5379e1a48704",
+    "bytes": 150479
+  },
+  {
+    "path": "assets/img/8_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/8_prediction.jpg",
+    "sha256": "43ec96cd8b0a7de85d1b361ae3b474c3e7def2e366d926645b0a08778e46d073",
+    "bytes": 195175
+  },
+  {
+    "path": "assets/img/1_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/1_input.jpg",
+    "sha256": "4f7cdd53336e9d210a0a89a5f418d8d0a5620a49b387688b0eb1fad5ce76aa9c",
+    "bytes": 153865
+  },
+  {
+    "path": "assets/img/1_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/1_prediction.jpg",
+    "sha256": "f8a7c0cc6d9e6996688edde24ec1702a98ba3c26e1688e0b0c50d8837bc6c9c3",
+    "bytes": 173075
+  },
+  {
+    "path": "assets/img/5_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/5_input.jpg",
+    "sha256": "80e3fdbfa734f1e2864eeb2ce2f7d13eaa028b07b91f2411e58d37380951ef9c",
+    "bytes": 158106
+  },
+  {
+    "path": "assets/img/5_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/5_prediction.jpg",
+    "sha256": "f28d5111c66ff8b979c2b5b2fed16687fcc3bfb4b590d809cd58072b6d3c7123",
+    "bytes": 175685
+  },
+  {
+    "path": "assets/img/4_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/4_input.jpg",
+    "sha256": "9f9ad86ad1ff9a11f0029bc1417198bd2ecfdcb7ba7615dadc1a9f3a119ff793",
+    "bytes": 155081
+  },
+  {
+    "path": "assets/img/4_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/4_prediction.jpg",
+    "sha256": "f80c8b7516bddec23c30dd4cd00fd268da5109e8b58830bc2a66a0079820b021",
+    "bytes": 163087
+  },
+  {
+    "path": "assets/img/9_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/9_input.jpg",
+    "sha256": "2d435dc8ea69cb84db93b076433f0046bf03686b457f28e587bd83895b1dd43a",
+    "bytes": 152592
+  },
+  {
+    "path": "assets/img/9_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/9_prediction.jpg",
+    "sha256": "ff73e4bff752f7ecb1248aa995294e6fa2db445c46ecfa18a931fc58c5c45559",
+    "bytes": 163844
+  },
+  {
+    "path": "assets/img/13_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/13_input.jpg",
+    "sha256": "7db900a7f843b73f103f963d56be86cdc9041100d9115482bc3535fb84080a64",
+    "bytes": 146907
+  },
+  {
+    "path": "assets/img/13_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/13_prediction.jpg",
+    "sha256": "a47454647389a531da4503e903a65f19f13e876390cf80c9d1a4e85f017b5b99",
+    "bytes": 170939
+  },
+  {
+    "path": "assets/img/6_input.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/6_input.jpg",
+    "sha256": "22410239a94199df2c5d37aefdbd795ef3295b51c2c45fa66ef56e5590f5a59b",
+    "bytes": 151808
+  },
+  {
+    "path": "assets/img/6_prediction.jpg",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/6_prediction.jpg",
+    "sha256": "011ae769b75c5fa0e96644ce214b6d2d87bcc54d45670c8a0d015761d50dc179",
+    "bytes": 164258
+  },
+  {
+    "path": "assets/img/DOI_logo.png",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/DOI_logo.png",
+    "sha256": "8c867489c561d2b1899bf024d6ea885e99ffa5b8abe8e6498548ca87bd27c0fc",
+    "bytes": 9210
+  },
+  {
+    "path": "assets/img/adobe_logo.png",
+    "url": "http://graphics.unibas.it/www/flash_no_flash/img/adobe_logo.png",
+    "sha256": "c340cb3d8f173f849f881164ac48da5b08738a46de4a8a1ed1c85a21bd0fb458",
+    "bytes": 17820
+  }
+]

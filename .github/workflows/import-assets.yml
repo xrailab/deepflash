@@ -1,0 +1,38 @@
+name: Import original DeepFlash media
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/import_assets.py
+      - scripts/media-manifest.json
+      - .github/workflows/import-assets.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-deepflash-media
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+      - name: Download and verify original images and video
+        run: python3 scripts/import_assets.py
+      - name: Store original media in this repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "All original media are already present."
+          else
+            git commit -m "Preserve all original DeepFlash images and video"
+            git push origin HEAD:main
+          fi
